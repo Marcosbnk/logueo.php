@@ -1,0 +1,15 @@
+# No subir configuraciones locales
+config.php
+
+# No subir archivos de XAMPP
+/xampp/
+phpmyadmin/
+
+# No subir bases de datos
+*.sql
+*.db
+
+# Archivos temporales
+*.tmp
+*.log
+.DS_Store
